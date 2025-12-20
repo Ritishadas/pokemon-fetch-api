@@ -11,10 +11,10 @@ async function fetchpoke() {
         const data = await response.json();
 
         const pokemonimg = data.sprites.front_default;
-        const imgelement = document.getElementById("pokemonimg");
+        const img= document.getElementById("pokemonimg");
 
-        imgelement.src = pokemonimg;
-        imgelement.style.display = "block";
+        img.src = pokemonimg;
+        img.style.display = "block";
     } 
     catch (error) {
         alert("Pokemon not found ❌");
